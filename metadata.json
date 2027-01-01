@@ -1,0 +1,6 @@
+{
+  "name": "CineStream - Player de Episódios",
+  "description": "Portal web para assistir capítulos e transmissões de vídeo diretamente pelo player do servidor com modo cinema e navegação contínua.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

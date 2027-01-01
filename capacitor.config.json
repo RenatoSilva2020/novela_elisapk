@@ -1,0 +1,13 @@
+{
+  "appId": "com.cinestream.quemamacuida",
+  "appName": "Quem Ama Cuida",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https",
+    "cleartext": true
+  },
+  "android": {
+    "allowMixedContent": true,
+    "backgroundColor": "#0b0f17"
+  }
+}
